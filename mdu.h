@@ -23,6 +23,8 @@
 #include <dirent.h>
 #include <pthread.h>
 #include <semaphore.h>
+#include <getopt.h>
+#include <linux/limits.h>
 #include "task_queue.h"
 
 #define MAX_PATH 4096
